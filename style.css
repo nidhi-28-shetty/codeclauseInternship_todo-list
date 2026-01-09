@@ -1,0 +1,80 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  min-height:100vh;
+  background:#ffd700; /* Yellow */
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  width:400px;
+  border-radius:15px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.input-container{
+  display:flex;
+  gap:10px;
+}
+
+#task{
+  flex:1;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+#add-task-btn{
+  background:#ffb703;
+  border:none;
+  width:40px;
+  border-radius:8px;
+  font-size:22px;
+  cursor:pointer;
+}
+
+#counter{
+  margin:15px 0;
+  font-weight:bold;
+}
+
+.todo-container{
+  background:#fff3cd;
+  padding:10px;
+  margin-bottom:8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-radius:8px;
+}
+
+.todo-container.completed p{
+  text-decoration:line-through;
+  color:gray;
+}
+
+.actions button{
+  margin-left:5px;
+  border:none;
+  padding:5px 8px;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.complete-btn{ background:#4caf50; color:white;}
+.edit-btn{ background:#2196f3; color:white;}
+.delete-btn{ background:#f44336; color:white;}
